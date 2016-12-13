@@ -16,7 +16,7 @@ Angular出现这种错误的原因，是由于没有在页面中使用模块引�
 Add the below code to your app.js or add it to your html file as script:<br/>
 `    var app = angular.module("app", []);
     app.controller("MyController", MyController);`
-2. How to form input file clear
+2. How to form input file clear<br/>
 `<input type="file" class="form-control" name="odpImageUpload" id="odpImageUpload">`<br/>
 After you choose one file and do the next operation, this file name will be remained in the input box, so how to reset this input to the former status?<br/>
 `document.getElementById("odpImageUpload").value = "";`
