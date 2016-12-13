@@ -13,6 +13,6 @@
     [解决连接](http://blog.csdn.net/seven_zhao/article/details/50538358)
 Angular出现这种错误的原因，是由于没有在页面中使用模块引入controller导致的，修改内容如下：
 添加：ng-app='app',然后在js中添加如下代码：<br/>
-Add the below code to your app.js or add it to your html file as script:
+Add the below code to your app.js or add it to your html file as script:<br/>
 `    var app = angular.module("app", []);
     app.controller("MyController", MyController);`
