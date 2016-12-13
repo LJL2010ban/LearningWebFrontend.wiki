@@ -12,5 +12,7 @@
 1. Error: [ng:areq] http://errors.AngularJS.org/1.4.8/ng/areq?p0=HelloCtrl&p1=not%20a%20function%2C%20got%20undefined
     [解决连接](http://blog.csdn.net/seven_zhao/article/details/50538358)
 Angular出现这种错误的原因，是由于没有在页面中使用模块引入controller导致的，修改内容如下：
-添加：ng-app='app',然后在js中添加如下代码：![ErrorPic](https://github.com/LJL2010ban/LearningWebFrontend/angularError1.png)
-
+添加：ng-app='app',然后在js中添加如下代码：
+Add the below code to your app.js or add it to your html file as script:
+    var app = angular.module("app", []);
+    app.controller("MyController", MyController);
