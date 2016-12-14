@@ -23,3 +23,7 @@ After you choose one file and do the next operation, this file name will be rema
 
 #AngularJS Learning Link
 [入门书籍](https://www.zouyesheng.com/angular.html)
+
+
+#Web APIs
+[FileReader](https://developer.mozilla.org/zh-CN/docs/Web/API/FileReader)
