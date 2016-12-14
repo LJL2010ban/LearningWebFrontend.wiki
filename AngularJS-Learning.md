@@ -20,3 +20,6 @@ Add the below code to your app.js or add it to your html file as script:<br/>
 `<input type="file" class="form-control" name="odpImageUpload" id="odpImageUpload">`<br/>
 After you choose one file and do the next operation, this file name will be remained in the input box, so how to reset this input to the former status?<br/>
 `document.getElementById("odpImageUpload").value = "";`
+
+#AngularJS Learning Link
+[入门书籍](https://www.zouyesheng.com/angular.html)
