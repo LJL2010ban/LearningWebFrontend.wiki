@@ -1,5 +1,6 @@
 # AngularJS base knowledge
 Introduce structure of a Angular project(http://xiajian.github.io/2015/04/19/angularjs)<br/>
+[AngularJS概括讲解](https://segmentfault.com/a/1190000005013657)<br/>
 1. $用于预定义对象； $scope 数据模型对象<br/>
 2. ng-model  实现数据绑定<br/>
 3. DOM元素上的ng-controller声明所有被它包含的元素都属于某个控制器<br/>
